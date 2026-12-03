@@ -23,12 +23,10 @@ I am a Silicon Systems Engineer specializing in Semiconductor Design and Verific
 ![NumPy](https://img.shields.io/badge/NumPy-013243)
 ![Pandas](https://img.shields.io/badge/Pandas-150458)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
 ![Verilog](https://img.shields.io/badge/Verilog-orange)
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-FF4500)
 ![Tcl](https://img.shields.io/badge/Tcl-3E7D9E)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8)
-![Simulink](https://img.shields.io/badge/Simulink-0076A8)
+
 
 ---
 
